@@ -1,3 +1,7 @@
+[Home](./Home)
+
+[Git Collab Instructions](./Git_Collab)
+
 # Git Collab instructions
 ## Personal Branches
 * Never work on or commit directly to the main branch. If you don't have a branch to work on, create one with
