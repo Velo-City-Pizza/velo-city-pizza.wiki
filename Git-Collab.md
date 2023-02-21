@@ -1,6 +1,6 @@
 [Home](./Home)
 
-[Git Collab Instructions](./Git_Collab)
+[Setup](./Setup)
 
 # Git Collab instructions
 ## Personal Branches
