@@ -1,6 +1,6 @@
 [Home](./Home)
 
-[Git Collab Instructions](./Git_Collab)
+[Git Collab Instructions](./Git-Collab)
 
 # Setup (Unix)
 ## Prerequisites
