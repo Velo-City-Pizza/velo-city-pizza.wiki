@@ -9,5 +9,5 @@
 * `cd backend`
 * `npm install`
 ## Run Server
-* Dev and Debug mode: `npm run dev`
+* Dev mode (hot reloading and logging enabled): `npm run dev`
 * Deployment mode: `npm start`
