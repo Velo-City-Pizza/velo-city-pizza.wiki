@@ -2,5 +2,5 @@
 
 # Setup (Unix)
 ## Prerequisites
-* Node installed (as of writing, 'node -v' gives v18.14.2 for Lance).
+* Node installed (as of writing, `node -v` gives v18.14.2 for Lance).
 * Nodemon installed `sudo npm install -g nodemon`.
