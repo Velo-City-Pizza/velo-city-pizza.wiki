@@ -1,4 +1,4 @@
-[Home](https://github.com/Lants/velo-city-pizza/wiki/Home)
+[Home](../Home)
 
 # Setup (Unix)
 ## Prerequisites
